@@ -3,22 +3,39 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="PhotoGuessの使い方、お問い合わせ、プライバシーに関するご案内。">
-  <title>Takenoko アプリサポート</title>
+  <meta name="description" content="TAKENOKOのアプリ一覧。">
+  <title>TAKENOKO | アプリ一覧</title>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
-  <header><a class="brand" href="/">Takenoko</a><nav aria-label="サイト内のページ"><a href="/photoguess/support/">サポート</a><a href="/photoguess/privacy/">プライバシー</a></nav></header>
-  <main id="main">
-    <h1>Takenoko アプリサポート</h1>
-    <p class="intro">Takenokoが提供するアプリの使い方、プライバシーに関する情報、お問い合わせ先をご案内します。</p>
-    <section class="home-card">
-      <h2>PhotoGuess（フォトゲス）</h2>
-      <p>自分の写真を見て、いつ撮ったかを当てるゲームです。iPhone・iPad・Appleシリコン搭載Macに対応します。</p>
-      <div class="links"><a href="/photoguess/support/">使い方・お問い合わせ</a><a href="/photoguess/privacy/">プライバシーポリシー</a></div>
-    </section>
+  <header class="masthead">
+    <div class="wrap">
+      <span class="wordmark">TAKENOKO</span>
+      <a class="top-link" href="mailto:takenokosupport@gmail.com?subject=TAKENOKO%E3%81%B8%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">お問い合わせ</a>
+    </div>
+  </header>
+  <main class="wrap directory" id="main">
+    <h1>アプリ一覧</h1>
+    <ul class="app-list">
+      <li>
+        <a class="app-card" href="/photoguess/" aria-labelledby="photoguess-title photoguess-action" aria-describedby="photoguess-description">
+          <div class="card-copy">
+            <img class="app-icon" src="/photoguess/assets/icon.png" width="60" height="60" alt="">
+            <h2 id="photoguess-title">PhotoGuess</h2>
+            <p class="card-description" id="photoguess-description"><span>この写真いつ撮った？</span><wbr><span>撮影日当てクイズ</span></p>
+            <span class="card-action" id="photoguess-action">アプリの詳細</span>
+          </div>
+          <div class="card-art" aria-hidden="true">
+            <div class="print">
+              <img src="/photoguess/assets/coast.jpg" width="1100" height="733" alt="">
+              <time datetime="2021-07-24">2021.07.24</time>
+            </div>
+          </div>
+        </a>
+      </li>
+    </ul>
   </main>
-  <footer><span>© Takenoko</span><a href="mailto:takenokosupport@gmail.com">お問い合わせ</a></footer>
+  <footer><div class="wrap"><small>© TAKENOKO</small></div></footer>
 </body>
 </html>
